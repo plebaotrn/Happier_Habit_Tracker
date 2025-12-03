@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home Fragment -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.happierhabittracker.ui.home.HomeFragment"
+        android:label="Habit Tracker"
+        tools:layout="@layout/fragment_home">
+
+        <action
+            android:id="@+id/action_homeFragment_to_addHabitFragment"
+            app:destination="@id/addHabitFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_habitDetailFragment"
+            app:destination="@id/habitDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_editHabitFragment"
+            app:destination="@id/editHabitFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_statisticsFragment"
+            app:destination="@id/statisticsFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <!-- Add Habit Fragment -->
+    <fragment
+        android:id="@+id/addHabitFragment"
+        android:name="com.example.happierhabittracker.ui.add.AddHabitFragment"
+        android:label="Create New Habit"
+        tools:layout="@layout/fragment_add_habit" />
+
+    <!-- Habit Detail Fragment -->
+    <fragment
+        android:id="@+id/habitDetailFragment"
+        android:name="com.example.happierhabittracker.ui.detail.HabitDetailFragment"
+        android:label="Habit Details"
+        tools:layout="@layout/fragment_habit_detail">
+
+        <argument
+            android:name="habitId"
+            app:argType="integer" />
+
+        <action
+            android:id="@+id/action_habitDetailFragment_to_editHabitFragment"
+            app:destination="@id/editHabitFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <!-- Edit Habit Fragment -->
+    <fragment
+        android:id="@+id/editHabitFragment"
+        android:name="com.example.happierhabittracker.ui.edit.EditHabitFragment"
+        android:label="Edit Habit"
+        tools:layout="@layout/fragment_edit_habit">
+
+        <argument
+            android:name="habitId"
+            app:argType="integer" />
+    </fragment>
+
+    <!-- Statistics Fragment -->
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.example.happierhabittracker.ui.statistics.StatisticsFragment"
+        android:label="Statistics"
+        tools:layout="@layout/fragment_statistics">
+
+        <action
+            android:id="@+id/action_statisticsFragment_to_addHabitFragment"
+            app:destination="@id/addHabitFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+</navigation>

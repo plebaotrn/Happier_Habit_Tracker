@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Happier Habit Tracker</string>
+
+    <!-- Tagline -->
+    <string name="app_tagline">Feel Happier, Feel Grateful!</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">🍊 HABIT TRACKER</string>
+    <string name="total_habits">Total Habits: %1$d</string>
+    <string name="empty_state_title">No habits yet</string>
+    <string name="empty_state_message">Tap + to create your first habit!</string>
+
+    <!-- Add/Edit Habit -->
+    <string name="create_new_habit">Create New Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="habit_description">Description</string>
+    <string name="category">Category</string>
+    <string name="icon">Icon</string>
+    <string name="target_days">Target Days per Week (1-7)</string>
+    <string name="color_theme">Color Theme</string>
+    <string name="select_icon">Tap to change icon</string>
+    <string name="preview">Preview</string>
+
+    <!-- Buttons -->
+    <string name="save">Save Habit</string>
+    <string name="update">Update Habit</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="back_to_home">← Back to Home</string>
+    <string name="mark_complete">✓ Mark as Complete Today</string>
+    <string name="completed_today">✓ Completed Today</string>
+    <string name="done">✓ Done</string>
+
+    <!-- Categories -->
+    <string name="category_health">Health</string>
+    <string name="category_fitness">Fitness</string>
+    <string name="category_mindfulness">Mindfulness</string>
+    <string name="category_learning">Learning</string>
+    <string name="category_productivity">Productivity</string>
+    <string name="category_social">Social</string>
+    <string name="category_finance">Finance</string>
+    <string name="category_creativity">Creativity</string>
+
+    <!-- Habit Detail -->
+    <string name="habit_details">Habit Details</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="best_streak">Best Streak</string>
+    <string name="total_days">Total Days</string>
+    <string name="completion_rate">Completion Rate</string>
+    <string name="created_on">Created: %1$s</string>
+    <string name="active_for">Active for: %1$d days</string>
+    <string name="last_completed">Last completed: %1$s</string>
+    <string name="not_completed_yet">Not completed yet</string>
+    <string name="target_days_week">Target: %1$d days per week</string>
+    <string name="day_streak">%1$d day streak</string>
+
+    <!-- Statistics -->
+    <string name="statistics">📊 Statistics</string>
+    <string name="your_statistics">Your Statistics</string>
+    <string name="overview">Overview</string>
+    <string name="overall_progress">Overall Progress</string>
+    <string name="streak_records">Streak Records</string>
+    <string name="highlights">Highlights</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    <string name="timeline">Timeline</string>
+
+    <string name="total_habits_stat">Total Habits</string>
+    <string name="active_habits">Active</string>
+    <string name="completed_stat">Completed</string>
+    <string name="average_streak">🔥 Average Streak</string>
+    <string name="longest_streak">🏆 Longest Streak</string>
+    <string name="current_longest">⚡ Current Longest</string>
+    <string name="perfect_streaks">🌟 Perfect Streaks (30+ days)</string>
+    <string name="best_performing">⭐ Best Performing Habit</string>
+    <string name="most_completed">🎯 Most Completed</string>
+    <string name="completed_today_stats">✅ Completed Today</string>
+    <string name="oldest_habit">🏁 Oldest Habit</string>
+    <string name="newest_habit">🌱 Newest Habit</string>
+
+    <!-- Messages -->
+    <string name="habit_created">✅ Habit \'%1$s\' created successfully!</string>
+    <string name="habit_updated">✅ Habit \'%1$s\' updated successfully!</string>
+    <string name="habit_deleted">Habit deleted</string>
+    <string name="habit_completed">🎉 Great job! Habit completed!</string>
+    <string name="already_completed_today">Already completed today! 🎉</string>
+    <string name="habit_not_found">Habit not found</string>
+
+    <!-- Validation Messages -->
+    <string name="error_name_required">Habit name is required</string>
+    <string name="error_name_too_short">Name must be at least 3 characters</string>
+    <string name="error_description_required">Description is required</string>
+    <string name="error_description_too_short">Description must be at least 10 characters</string>
+    <string name="error_target_days_invalid">Enter a number between 1 and 7</string>
+
+    <!-- Delete Confirmation -->
+    <string name="delete_habit_title">Delete Habit</string>
+    <string name="delete_habit_message">Are you sure you want to delete \'%1$s\'? This action cannot be undone.</string>
+
+    <!-- Motivational Messages -->
+    <string name="motivation_start">Start your journey today! 🌱</string>
+    <string name="motivation_building">Keep going! You\'re building momentum! 💪</string>
+    <string name="motivation_progress">Amazing progress! You\'re on fire! 🔥</string>
+    <string name="motivation_dedication">Incredible dedication! You\'re a champion! 🏆</string>
+    <string name="motivation_legendary">Legendary status achieved! 👑</string>
+
+    <string name="stats_motivation_outstanding">🏆 Outstanding! You\'re a habit master!</string>
+    <string name="stats_motivation_excellent">🌟 Excellent work! Keep it up!</string>
+    <string name="stats_motivation_good">💪 Good progress! You\'re doing great!</string>
+    <string name="stats_motivation_keep_going">🌱 Keep going! Every day counts!</string>
+    <string name="stats_motivation_start">🚀 Start small, dream big!</string>
+
+    <!-- Menu Items -->
+    <string name="menu_statistics">Statistics</string>
+    <string name="menu_settings">Settings</string>
+
+    <!-- Content Descriptions -->
+    <string name="add_habit_fab">Add new habit</string>
+    <string name="habit_icon">Habit icon</string>
+    <string name="color_option">Color option</string>
+
+    <!-- Empty States -->
+    <string name="no_statistics">No statistics yet</string>
+    <string name="create_habits_stats">Create habits to see your stats!</string>
+    <string name="add_habit">+ Add Habit</string>
+    <string name="add_new_habit">+ Add New Habit</string>
+
+    <!-- Course Info -->
+    <string name="course_code">COS30017</string>
+    <string name="student_id">plebaotrn</string>
+    <string name="assignment_date">2025-11-17</string>
+
+    <string name="widget_description">Quick view of your habit progress</string>
+</resources>

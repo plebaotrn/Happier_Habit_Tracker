@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_weekly_habit"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header Row (from habit_card) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/text_habit_icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍊"
+                android:textSize="32sp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/text_habit_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Habit Name"
+                    android:textColor="@android:color/white"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/text_category"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Category"
+                    android:textColor="@android:color/white"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/text_streak"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5 day streak"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Description (from habit_card) -->
+        <TextView
+            android:id="@+id/text_habit_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Habit description goes here"
+            android:textColor="@android:color/white"
+            android:textSize="14sp" />
+
+        <!-- Target Info -->
+        <TextView
+            android:id="@+id/text_target_days"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Target: 5/7 days"
+            android:textSize="12sp"
+            android:textColor="@android:color/white" />
+
+        <!-- 7 Day Circles with Days of Week -->
+        <LinearLayout
+            android:id="@+id/layout_day_circles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:weightSum="7">
+
+            <TextView
+                android:id="@+id/circle_sun"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:gravity="center"
+                android:text="S"
+                android:textSize="14sp"
+                android:textColor="@color/white"
+                android:background="@drawable/circle_day_empty"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/circle_mon"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:gravity="center"
+                android:text="M"
+                android:textSize="14sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/circle_day_filled"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/circle_tue"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:gravity="center"
+                android:text="T"
+                android:textSize="14sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/circle_day_filled"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/circle_wed"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:gravity="center"
+                android:text="W"
+                android:textSize="14sp"
+                android:textColor="@color/white"
+                android:background="@drawable/circle_day_empty"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/circle_thu"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:gravity="center"
+                android:text="T"
+                android:textSize="14sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/circle_day_filled"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/circle_fri"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:gravity="center"
+                android:text="F"
+                android:textSize="14sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/circle_day_filled"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/circle_sat"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:gravity="center"
+                android:text="S"
+                android:textSize="14sp"
+                android:textColor="@color/white"
+                android:background="@drawable/circle_day_empty"
+                android:clickable="true"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <!-- Weekly Progress Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/progress_bar_weekly"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:progress="60"
+                app:indicatorColor="@android:color/white"
+                app:trackColor="#80FFFFFF"
+                app:trackCornerRadius="8dp"
+                app:trackThickness="8dp" />
+
+            <TextView
+                android:id="@+id/text_weekly_progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="4/5"
+                android:textColor="@android:color/white"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
